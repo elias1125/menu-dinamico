@@ -1,0 +1,23 @@
+{
+  "menu": [
+    { "id": 1, "title": "Inicio", "link": "#inicio" },
+    {
+      "id": 2,
+      "title": "Productos",
+      "submenus": [
+        {
+          "id": 3,
+          "title": "Electrónica",
+          "submenus": [
+            { "id": 10, "title": "Celulares", "link": "#celulares" },
+            { "id": 11, "title": "Computadoras", "link": "#computadoras" },
+            { "id": 12, "title": "TVs", "link": "#tvs" }
+          ]
+        },
+        { "id": 4, "title": "Ropa", "link": "#ropa" },
+        { "id": 5, "title": "Hogar", "link": "#hogar" }
+      ]
+    },
+    { "id": 9, "title": "Contacto", "link": "#contacto" }
+  ]
+}
